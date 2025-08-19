@@ -23,12 +23,12 @@
 #define USER_ID "demouser123"
 
 // Device configuration
-#define DEVICE_ID "esp8266_living_room"  // Unique identifier for this device
-#define DEVICE_TYPE "smart-light"  // Options: "tv", "air-conditioner", "smart-light", "fan"
-#define DEVICE_NAME "Living Room Smart Light"
+#define DEVICE_ID "esp8266_bed_room"  // Unique identifier for this device
+#define DEVICE_TYPE "air-conditioner"  // Options: "tv", "air-conditioner", "smart-light", "fan"
+#define DEVICE_NAME "Bedroom AC"
 #define DEVICE_BRAND "ESP8266"
 #define DEVICE_MODEL "DIY Smart Device"
-#define DEVICE_DESCRIPTION "ESP8266-based smart light with remote control"
+#define DEVICE_DESCRIPTION "ESP8266-based smart device with remote control"
 
 // Hardware pin configurations (NodeMCU pin mapping)
 #define POWER_LED_PIN 2        // Built-in LED for power status (NodeMCU D4)
